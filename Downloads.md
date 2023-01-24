@@ -14,4 +14,4 @@ Changelog:
 
 [Download (.zip)](https://github.com/LinkexaHy/Linkexa-Faithful-64x/releases/download/v1.0.0/Linkexa.Faithful.64x.zip)
 
-[Download (.mcpack](https://github.com/LinkexaHy/Linkexa-Faithful-64x/releases/download/v1.0.0/Linkexa.Faithful.64x.mcpack)
+[Download (.mcpack)](https://github.com/LinkexaHy/Linkexa-Faithful-64x/releases/download/v1.0.0/Linkexa.Faithful.64x.mcpack)
